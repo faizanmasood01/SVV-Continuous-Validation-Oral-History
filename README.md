@@ -1,2 +1,5 @@
 # SVV-Continuous-Validation-Oral-History
 Lab_Task_9
+Task1_Validation_Criteria.md
+Task2_Automated_Validation_Checks.md
+Task3_Continuous_Validation_Evidence.md
